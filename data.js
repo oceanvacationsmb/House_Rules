@@ -1,4 +1,71 @@
 const PROPERTY_GUIDES = {
+  "12014": {
+    "propertyName": "120B-14",
+    "slug": "12014",
+    "page": "12014.html",
+    "guestyUrl": "https://oceanvacationsmb.guestybookings.com/properties/6b1c4d07a0fafe0034f99114",
+    "address": "120 14th Ave S, Surfside Beach, SC 29575",
+    "unit": "Unit B",
+    "heroImage": "",
+    "parkingSpaces": "Up to 6 on the driveway",
+    "minAge": "25",
+    "sections": [
+      {
+        "title": "Basic House Rules",
+        "icon": "🚭",
+        "color": "red",
+        "details": "The booking guest must be at least 25 years old, be present at check-in, and stay for the entire reservation. The booking guest is responsible for damage or rule violations caused by their group.\nThis is Unit B, a six-bedroom townhouse in a duplex.\nThe home accommodates a maximum of 14 guests.\nYoung children must be supervised by an adult at all times.\nNo smoking, pets, fireworks, parties, or loud music.\nNo diving or glass in the pool area.\nBath towels are for use inside the home only. Do not use them to remove makeup.\nLeave all household items in the home, including bedding, pillows, chairs, cookware, dishes, glassware, and silverware. Do not take them to the beach or another property.\nCheckout is at 10:00 AM. Late checkout is not permitted."
+      },
+      {
+        "title": "Parking",
+        "icon": "🚗",
+        "color": "teal",
+        "details": "Up to 6 on the driveway\nPark in our driveway only. Do not block or park on the neighbor's driveway.\nNo curbside, street, or grass parking. City towing is enforced.\nBikers and trailers are welcome."
+      },
+      {
+        "title": "Pool / Amenities",
+        "icon": "🏊",
+        "color": "aqua",
+        "details": "The pool is private. The pool and jetted tub are not heated, and neither can be heated.\nChildren and infants must be supervised at all times.\nSwim at your own risk. There is no lifeguard on duty.\nNo pushing, running, jumping, or diving.\nNo glass in or around the pool. Use plastic cups only.\nNo food inside the pool.\nDo not touch or adjust pool equipment.\nThe pool is cleaned twice per week from April 1 to September 15, and once per week from September 15 to April 1.\nLeaves or debris may occasionally appear due to outdoor conditions.\nRinse sand off thoroughly at the outdoor shower or hose before entering the pool. A $50 cleaning fee applies if sand is not rinsed off.\nBeach gear and pool items are not provided."
+      },
+      {
+        "title": "Elevator / Stairs",
+        "icon": "🛗",
+        "color": "purple",
+        "details": "This multi-level home has no elevator.\nStairs are required, and all guests must be able to climb them."
+      },
+      {
+        "title": "BBQ Grill",
+        "icon": "🔥",
+        "color": "orange",
+        "details": "A gas BBQ grill is available for your use.\nGuests are responsible for supplying or refilling propane as needed.\nTurn off the grill and close the propane valve after each use. Clean the grill once it has cooled.\nKeep the grill in its designated spot. Do not move it closer to the house or under a covered area."
+      },
+      {
+        "title": "Trash / Garbage",
+        "icon": "🗑️",
+        "color": "yellow",
+        "details": "Trash pickup is managed by the Town of Surfside Beach. City schedules may change.\nMay 15 to September 15: garbage pickup is Monday, Thursday, and Saturday.\nRecycling pickup is Friday.\nAfter September 15 (or the second Saturday in September): garbage pickup is Saturday only.\nTrash carts are located on the driveway. Keep lids fully closed.\nDo not block the driveway or trash carts. The city needs access to roll the carts out.\nAlways use trash bags. No loose food or liquids in the carts.\nA $25 cleaning fee applies per cart if loose trash or food requires cleaning.\nIf carts are full from previous guests, leave them on the driveway as directed for the next pickup."
+      },
+      {
+        "title": "TV / Streaming Rules",
+        "icon": "📺",
+        "color": "orange",
+        "details": "Smart TV with apps only. No local or premium channels.\nDo not purchase or upgrade streaming services. An upgrade fee applies.\nLog out of your streaming accounts before checkout."
+      },
+      {
+        "title": "Checkout Instructions",
+        "icon": "✅",
+        "color": "gray",
+        "details": "Checkout time is 10:00 AM. Late checkout is not permitted.\nDo not make the beds.\nLoad used dishes into the dishwasher and start the cycle.\nRemove all trash and boxes.\nDo not leave food or beverages.\nIf you used the BBQ grill, clean it.\nRemove personal items and trash from the pool area.\nLog out of all streaming services.\nTurn off lights, TVs, and appliances.\nSet the thermostat to 74°F in summer or 68°F in winter.\nReturn moved furniture to its original place.\nClose all windows and lock the door.\nCheck for all personal belongings before leaving.\nThank you for staying with Ocean Vacations. We hope you had a wonderful stay and a safe trip home."
+      },
+      {
+        "title": "Forgot something?",
+        "icon": "📦",
+        "color": "blue",
+        "details": "Contact us within 24 hours after departure about forgotten items.\nRecovered items are transferred to a third-party shipper, who will contact you directly to collect packing, shipping, and handling payment."
+      }
+    ]
+  },
   "214": {
     "propertyName": "214",
     "slug": "214",
