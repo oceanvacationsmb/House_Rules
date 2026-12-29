@@ -1566,7 +1566,7 @@ const PROPERTY_GUIDES = {
         "title": "Basic House Rules",
         "icon": "🚭",
         "color": "red",
-        "details": "The booking guest must be at least 25 years old, be present at check-in, and stay for the entire reservation. The booking guest is responsible for damage or rule violations caused by their group.\nThis is Unit B, a six-bedroom townhouse\nThe home accommodates a maximum of 22 guests.\nYoung children must be supervised by an adult at all times.\nNo smoking, pets, fireworks, parties, or loud music.\nNo diving or glass in the pool area.\nBath towels are for use inside the home only. Do not use them to remove makeup.\nLeave all household items in the home, including bedding, pillows, chairs, cookware, dishes, glassware, and silverware. Do not take them to the beach or another property.\nCheckout is at 10:00 AM. Late checkout is not permitted."
+        "details": "The booking guest must be at least 25 years old, be present at check-in, and stay for the entire reservation. The booking guest is responsible for damage or rule violations caused by their group.\nThis is Unit B, a six-bedroom 6.5 Bath\nThe home accommodates a maximum of 22 guests.\nYoung children must be supervised by an adult at all times.\nNo smoking, pets, fireworks, parties, or loud music.\nNo diving or glass in the pool area.\nBath towels are for use inside the home only. Do not use them to remove makeup.\nLeave all household items in the home, including bedding, pillows, chairs, cookware, dishes, glassware, and silverware. Do not take them to the beach or another property.\nCheckout is at 10:00 AM. Late checkout is not permitted."
       },
       {
         "title": "Parking",
